@@ -3,15 +3,23 @@ Relatório
 
 Problema de programação linear: máximizar crianças com presentes
 
+{Ck |t, k=1} Crianças
+{Ff |n, f=1} Fábricas
+{Pi |m, i=1} Paises
+-wishes(Ci) => fábricas que produzem os brinquedos da lista de Ci
+-Cada Criança só pode receber um único brinquedo (de uma única fábrica)
+-Max()
+
 1-Identificar as variáveis do Problema
 
-
+Para cada criança k e para cada fábrica f que pertence a wishes(Ck):
+x(Ck,Ff) = 1 se a criança recebe um brinquedo da fábrica 
+x(Ck,Ff) = 0 caso contrário
 
 2-Modelar o objetivo
 
 O objetivo é maximizar a quantidade de crianças satisfeitas, isto é, que receberam um presente do Pai Natal.
-Objetivo = max sum
-
+Objetivo = max (somatório para todos os k (somatório para todos os f (x(k,f))))
 
 3-Identificar as restrições do Problema
 
