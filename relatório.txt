@@ -1,0 +1,36 @@
+# ASA3
+Relatório
+
+Problema de programação linear: máximizar crianças com presentes
+
+1-Identificar as variáveis do Problema
+
+
+
+2-Modelar o objetivo
+
+O objetivo é maximizar a quantidade de crianças satisfeitas, isto é, que receberam um presente do Pai Natal.
+Objetivo = max sum
+
+
+3-Identificar as restrições do Problema
+
+a)Cada criança recebe apenas 1 brinquedo:
+
+b)Stock máximo de cada fábrica:
+
+c)Máximo de exportações por país:
+
+d)Mínimo de entregas por país:
+
+
+Programa Linear
+
+
+Número de restrições
+
+
+Número de variáveis
+
+
+Análise Experimental
