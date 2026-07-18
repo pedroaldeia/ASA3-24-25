@@ -1,6 +1,6 @@
 # Maximum Flow Solver
 
-[Scope of Work](https://github.com/pedroaldeia/Maximum-Flow-Solver/blob/master/ASA_2425_P3_template.pdf)
+[Scope of Work](https://github.com/pedroaldeia/Maximum-Flow-Solver/blob/master/p3.pdf) | [Implementation](https://github.com/pedroaldeia/Maximum-Flow-Solver/blob/master/proj.py)
 
 This is a maximum flow problem solver implementation in python using PuLP.
 
